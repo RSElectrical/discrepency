@@ -105,11 +105,13 @@ export default async function Home({ searchParams }: PageProps) {
   );
 
   return (
-    <main className="min-h-screen">
+    <>
+<aside className="rs-sidebar" aria-label="RS Electrical systems"><div className="rs-brand"><span className="rs-monogram">RS</span><div>RS ELECTRICAL<small>SUPPLIES</small></div></div><p className="rs-nav-label">WORKSPACE</p><nav aria-label="Workspace"><a href="https://rs-electrical-routes.rs-electrica-3196.chatgpt.site/">Route planner</a><a href="https://rs-product-publisher.netlify.app/">Stock Sync</a><a href="https://rs-product-publisher.netlify.app/preorders/">Pre-orders</a><a href="https://discrepency.netlify.app/" aria-current="page">Discrepancies</a></nav><div className="rs-sidebar-footer">RS Electrical Supplies<small>Staff workspace</small></div></aside>
+<main className="min-h-screen rs-main">
       <header className="topbar">
         <div>
           <p className="eyebrow">Warehouse stock control</p>
-          <h1>Stock discrepancy log</h1>
+          <h1>Discrepancies</h1>
         </div>
         <div className="date-pill">{formatDay(today)}</div>
       </header>
@@ -377,5 +379,6 @@ export default async function Home({ searchParams }: PageProps) {
         </section>
       </div>
     </main>
+</>
   );
 }
